@@ -33,3 +33,7 @@ classDiagram
 g++ -std=c++17 -Wall -Wextra main.cpp -o app && ./app
 g++ -std=c++17 -Wall -Wextra tests.cpp -o tests && ./tests
 ```
+
+## Tests
+
+The test cases are documented in [TEST_CASES.md](TEST_CASES.md) and automated in `tests.cpp`.
